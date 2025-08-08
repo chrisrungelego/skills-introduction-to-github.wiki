@@ -5,4 +5,3 @@ Boots on the ground all hands on deck let’s double down on to be on the same p
 * It is bullshit
 * Never meant to work
 
-![alt](https://www.google.com/url?sa=i&url=https%3A%2F%2Fblog.minifigures.com%2Fnon-standard-lego-heads-throughout-the-years%2F&psig=AOvVaw1ZXWh6LjOzcHRCIDQ6Y57r&ust=1754736579388000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCLjC5aaF-44DFQAAAAAdAAAAABAE)
